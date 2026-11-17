@@ -5,6 +5,7 @@ import { isUserLoggedInAtom } from "../../data/atoms/isUserLoggedIn"
 import { useLocation } from "wouter"
 import { useEffect } from "react"
 import LoginUser from "../../components/containers/LoginUser"
+import StatefulButton from "../../components/shared/StatefulButton"
 
 const url = `http://localhost:8000/login`;
 const Login = () => {
@@ -36,7 +37,10 @@ const Login = () => {
     }
 
     return (
-        <LoginUser callback={LoginUserCallback} />
+        <>
+            <LoginUser callback={LoginUserCallback}  />
+            <StatefulButton />
+        </>
     )
 
 
