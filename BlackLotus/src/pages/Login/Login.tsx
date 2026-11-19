@@ -37,10 +37,7 @@ const Login = () => {
     }
 
     return (
-        <>
-            <LoginUser callback={LoginUserCallback}  />
-            <StatefulButton />
-        </>
+        <LoginUser callback={LoginUserCallback}  />
     )
 
 

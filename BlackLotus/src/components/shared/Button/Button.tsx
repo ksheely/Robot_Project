@@ -1,3 +1,4 @@
+import { useState } from "react";
 import "./Button.css"
 
 const Button = ({ ...props }) => {
@@ -7,13 +8,18 @@ const Button = ({ ...props }) => {
     width = "150px",
     text,
     textColor = 'white', 
-    background,
+    background = 'bg-brand',
     callback = () => {},
+    isDisabled = false,
   } = props;
 
-  const clickHandler = () => {
-    console.log("button clicked")
-    callback("button clicked")
+  
+  const clickHandler = (event: React.MouseEvent<HTMLButtonElement>) => {
+    event.preventDefault()
+    if (!isDisabled) {
+      console.log("button clicked")
+      callback(event)
+    }
   } 
 
   return (
@@ -22,8 +28,10 @@ const Button = ({ ...props }) => {
     `primary-color 
     ${background} 
     text-${textColor} 
-    bg-brand 
     box-border 
+    enabled:hover:bg-blue-700 
+    ${isDisabled ? 'opacity-50' : ''}
+    ${isDisabled ? 'cursor-not-allowed' : ''}
     border 
     border-transparent 
     hover:bg-brand-strong 

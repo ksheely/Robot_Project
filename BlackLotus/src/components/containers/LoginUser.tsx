@@ -1,7 +1,7 @@
-import Button from "../../components/shared/Button"
 import Input from "../../components/shared/Input"
 import RouteLink from "../../components/shared/RouteLink"
 import { useForm } from 'react-hook-form'
+import StatefulButton from "../shared/StatefulButton"
 
 
 const email = "email"
@@ -43,7 +43,7 @@ const LoginUser = ({callback = () => {}}: LoginAuthProps) => {
                         <RouteLink text="forgot password?" href="/home" />
                     </div>
                 </div>
-                <Button className="bg-violet-200 w-full" text="Log In" type="submit" />
+                <StatefulButton className="bg-violet-200 w-full" text="Log In" type="submit" />
             </form>
         </div>
 
