@@ -17,6 +17,7 @@ const Routes = () => {
                 <Route path="/Login" component={Login}/>
                 <Route path="/Send-Message" component={SendMessage}/>
             </Switch>
+            <Route path="/" component={Home}/>
         </Router>
 
     )

@@ -1,0 +1,188 @@
+
+.rb-login-page {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    background: radial-gradient(
+        ellipse at top right,
+        #e5d7f5,
+        #faf8fc 65%
+    );
+    color: #301447;
+}
+
+.rb-login-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 38px;
+    background: #ffffff;
+    border: 1px solid #e5ddec;
+    border-radius: 18px;
+    box-shadow: 0 20px 65px rgba(48, 20, 71, 0.09);
+}
+
+.rb-login-brand {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.rb-login-brand img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin: 0 auto 12px;
+}
+
+.rb-login-brand h2 {
+    font-size: 23px;
+    font-weight: 750;
+    color: #49306e;
+}
+
+.rb-login-brand p {
+    color: #897b96;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.rb-login-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.rb-login-heading h1 {
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -1px;
+    color: #301447;
+}
+
+.rb-login-heading p {
+    color: #82758e;
+    font-size: 14px;
+    margin-top: 9px;
+}
+
+.rb-login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.rb-login-form label {
+    color: #40334d;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.rb-login-form input {
+    width: 100%;
+    min-height: 46px;
+    background: #faf8fc;
+    color: #301447;
+    border: 1px solid #dcd2e7;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 14px;
+    margin-top: 7px;
+}
+
+.rb-login-form input:focus {
+    outline: none;
+    border-color: #76539b;
+    box-shadow: 0 0 0 3px #ede5f6;
+}
+
+.rb-login-form button[type="submit"] {
+    width: 100%;
+    min-height: 46px;
+    background: #49306e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px;
+    font-size: 14px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.rb-login-form button[type="submit"]:hover {
+    background: #301447;
+}
+
+.rb-login-notice {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #82758e;
+}
+
+.rb-login-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 28px 0 20px;
+}
+
+.rb-login-divider span {
+    flex: 1;
+    height: 1px;
+    background: #e5ddec;
+}
+
+.rb-login-divider p {
+    color: #82758e;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.rb-create-account {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #49306e;
+    border-radius: 8px;
+    color: #49306e;
+    font-weight: 650;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.rb-create-account:hover {
+    background: #ede5f6;
+}
+
+.rb-back-home {
+    display: block;
+    text-align: center;
+    font-size: 12px;
+    color: #897b96;
+    text-decoration: none;
+    margin-top: 25px;
+}
+
+.rb-back-home:hover {
+    color: #49306e;
+}
+
+.rb-login-footer {
+    text-align: center;
+    font-size: 12px;
+    color: #897b96;
+    margin-top: 28px;
+}
+
+@media (max-width: 480px) {
+    .rb-login-page {
+        padding: 25px 15px;
+    }
+
+    .rb-login-card {
+        padding: 25px;
+    }
+}

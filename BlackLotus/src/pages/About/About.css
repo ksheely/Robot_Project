@@ -1,0 +1,201 @@
+
+.rb-about {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+    background: #faf8fc;
+    color: #301447;
+    text-align: left;
+}
+
+.rb-about-hero {
+    padding: 90px 6%;
+    text-align: center;
+    background: linear-gradient(120deg, #29143f, #604185);
+    color: white;
+}
+
+.rb-about-hero > span {
+    color: #febd11;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.rb-about-hero h1 {
+    font-size: clamp(36px, 5vw, 62px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin: 18px 0;
+}
+
+.rb-about-hero p {
+    max-width: 620px;
+    margin: auto;
+    color: #dfd2ed;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.rb-about-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 70px;
+    align-items: center;
+    max-width: 1300px;
+    margin: auto;
+    padding: 80px 6%;
+}
+
+.rb-about-label {
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 2px;
+    color: #76539b;
+}
+
+.rb-about-story h2 {
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 750;
+    letter-spacing: -1.5px;
+    margin: 17px 0 24px;
+}
+
+.rb-about-story p {
+    color: #716779;
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 20px;
+}
+
+.rb-about-button {
+    display: inline-block;
+    padding: 14px 25px;
+    margin-top: 8px;
+    background: #49306e;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.rb-about-button:hover {
+    background: #301447;
+}
+
+.rb-about-university {
+    min-height: 340px;
+    padding: 45px;
+    border: 1px solid #e1d6eb;
+    border-radius: 20px;
+    background: linear-gradient(150deg, white, #ede5f6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(48,20,71,0.08);
+}
+
+.rb-about-university img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+.rb-about-university > span {
+    color: #76539b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.rb-about-university h2 {
+    font-size: 26px;
+    font-weight: 750;
+    margin: 12px 0;
+}
+
+.rb-about-university p {
+    color: #82758e;
+    font-size: 14px;
+}
+
+.rb-about-gold-line {
+    height: 4px;
+    width: 60px;
+    background: #febd11;
+    margin-top: 25px;
+    border-radius: 4px;
+}
+
+.rb-about-values {
+    background: white;
+    padding: 65px 6% 80px;
+    border-top: 1px solid #eee7f4;
+}
+
+.rb-about-values > h2 {
+    font-size: 34px;
+    font-weight: 750;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.rb-about-value-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.rb-about-value-grid article {
+    padding: 30px;
+    border: 1px solid #e8e0ef;
+    border-radius: 14px;
+    background: #faf8fc;
+}
+
+.rb-about-value-grid article > span {
+    color: #9879b7;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.rb-about-value-grid h3 {
+    font-size: 21px;
+    font-weight: 700;
+    margin: 16px 0 10px;
+}
+
+.rb-about-value-grid p {
+    font-size: 14px;
+    color: #716779;
+    line-height: 1.8;
+}
+
+.rb-about-footer {
+    background: #29143f;
+    color: #dfd2ed;
+    padding: 30px;
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 800px) {
+    .rb-about-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 45px 6%;
+    }
+
+    .rb-about-value-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rb-about-hero {
+        padding: 65px 5%;
+    }
+}
