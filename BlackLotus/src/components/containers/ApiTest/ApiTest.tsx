@@ -6,8 +6,7 @@ useEffect(() => {
 
 
 const getapi = async () => {
-    const response = await fetch("http://localhost:8000/users", {
-        method: "GET",
+    const response = await fetch(`${import.meta.env.VITE_API_URL || "http://localhost:8000"}/users`, {
         headers: {
             "Content-Type": "application/json", 
             "Access-Control-Allow-Origin": "*"
