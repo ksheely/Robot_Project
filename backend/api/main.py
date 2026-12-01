@@ -11,7 +11,8 @@ app = FastAPI()
 # CORS configuration
 # In production, you should specify the allowed origins more securely
 origins = [
-    "http://localhost:5173", "*"
+    "http://localhost:5173",
+    "https://robot-delivery-frontend.onrender.com"
 ]
 app.add_middleware(
     CORSMiddleware,
