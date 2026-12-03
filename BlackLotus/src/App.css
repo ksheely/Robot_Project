@@ -49,3 +49,20 @@ body {
 .read-the-docs {
   color: white;
 }
+
+/* Full-width application layout */
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: block;
+  background-color: #faf8fc;
+}

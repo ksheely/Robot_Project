@@ -9,7 +9,7 @@ import { useEffect } from 'react'
 function App() {
   
   useEffect(() => {
-    fetch("http://localhost:8000")
+    fetch(import.meta.env.VITE_API_URL || "http://localhost:8000")
   }, [])
   return (
     <>
