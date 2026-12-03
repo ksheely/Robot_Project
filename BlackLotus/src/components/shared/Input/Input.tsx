@@ -8,15 +8,11 @@ const Input = ({ ...props }) => {
         callback = () => {},
         id,
         label,
-        required,
+        register,
+        validators = {},
     } = props;
 
-    const {
-        register,
-        
-        // formState: { errors, isDirty, isSubmitting, isValid },
-      } = useForm({ mode: 'onChange' })
-
+   
       const handleChange = (data:any) => {
         return callback({
             id,
@@ -39,7 +35,7 @@ const Input = ({ ...props }) => {
                 id={id}
                 className="bg-violet-100 border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
                 placeholder={placeholder}
-                {...register(id,{required})}
+                {...register(id, validators)}
                 onChange={handleChange}
             />
         </div>

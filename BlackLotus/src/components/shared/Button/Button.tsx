@@ -8,10 +8,11 @@ const Button = ({ ...props }) => {
     width = "150px",
     text,
     textColor = 'white', 
-    background = 'bg-brand',
+    background  = "bg-violet-500",
     callback = () => {},
     isDisabled = false,
   } = props;
+
 
   
   const clickHandler = (event: React.MouseEvent<HTMLButtonElement>) => {
@@ -25,13 +26,13 @@ const Button = ({ ...props }) => {
   return (
     <button 
     className={
-    `primary-color 
+    `
     ${background} 
+    button 
     text-${textColor} 
     box-border 
     enabled:hover:bg-blue-700 
-    ${isDisabled ? 'opacity-50' : ''}
-    ${isDisabled ? 'cursor-not-allowed' : ''}
+    ${isDisabled ? 'disabled' : ''}
     border 
     border-transparent 
     hover:bg-brand-strong 

@@ -20,8 +20,8 @@ const Nav = ({ }) => {
   <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
     <div className="flex items-center space-x-3 rtl:space-x-reverse">
         <img src={logo} className="h-7" alt="MNSU logo" />
-        {/* <span className="self-center text-xl text-heading font-semibold whitespace-nowrap">Robobite</span> */}
-        <RouteLink text="Robobite" href="/" />
+        {/* <span className="self-center text-xl text-heading font-semibold whitespace-nowrap">Messaging Service</span> */}
+        <RouteLink text="Messaging Service" href="/" />
     </div>
     <button data-collapse-toggle="navbar-default" type="button" className="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
         <span className="sr-only">Open main menu</span>
