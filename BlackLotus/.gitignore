@@ -33,3 +33,6 @@ dist-ssr
 **/.env.*
 **.env.*
 .db.env
+
+# Vite generated cache
+.vite/

@@ -1,7 +1,139 @@
 
-
-
 .primary-color {
-     /* background-color: rgb(119, 7, 224); */
-        background-color: var(--main-brand-color);
+  background-color: var(--main-brand-color);
+}
+
+.rb-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: linear-gradient(110deg, #29143f, #49306e);
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 24px rgba(30, 12, 48, 0.12);
+}
+
+.rb-nav-inner {
+  max-width: 1440px;
+  min-height: 80px;
+  margin: 0 auto;
+  padding: 14px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.rb-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: white;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.rb-brand img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.rb-brand-divider {
+  width: 1px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.rb-brand-name {
+  display: block;
+  font-size: 23px;
+  font-weight: 750;
+  letter-spacing: -0.8px;
+}
+
+.rb-brand-subtitle {
+  display: block;
+  font-size: 11px;
+  color: #d9caea;
+  letter-spacing: 0.5px;
+}
+
+.rb-nav-links,
+.rb-nav-auth {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rb-nav-link {
+  color: #e6dcef;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.rb-nav-link:hover,
+.rb-nav-link.is-active {
+  background: rgba(255, 255, 255, 0.13);
+  color: white;
+}
+
+.rb-sign-in {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  color: #301447;
+  padding: 11px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.rb-sign-in:hover {
+  background: #febd11;
+}
+
+.rb-menu-toggle {
+  display: none;
+  color: white;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 8px;
+}
+
+@media (max-width: 1050px) {
+  .rb-nav-inner {
+    flex-wrap: wrap;
+  }
+
+  .rb-menu-toggle {
+    display: flex;
+  }
+
+  .rb-nav-links {
+    display: none;
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+    padding-bottom: 12px;
+  }
+
+  .rb-nav-links.is-open {
+    display: flex;
+  }
+
+  .rb-nav-auth {
+    flex-wrap: wrap;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
 }

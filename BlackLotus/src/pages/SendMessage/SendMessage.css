@@ -1,0 +1,479 @@
+
+.rb-message-page {
+  min-height: calc(100vh - 80px);
+  background: #f8f6fb;
+  color: #241c30;
+  padding: 36px 4%;
+  text-align: left;
+}
+
+.rb-message-top {
+  max-width: 1500px;
+  margin: 0 auto 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.rb-message-breadcrumb {
+  font-size: 12px;
+  color: #8b7c9a;
+  margin-bottom: 10px;
+}
+
+.rb-message-top h1 {
+  color: #301447;
+  font-size: 35px;
+  font-weight: 750;
+  letter-spacing: -1.2px;
+  margin-bottom: 7px;
+}
+
+.rb-message-top p {
+  font-size: 14px;
+  color: #82758e;
+}
+
+.rb-demo-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #eee5f7;
+  color: #64358c;
+  border-radius: 30px;
+  padding: 8px 15px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.rb-demo-indicator > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8763ad;
+}
+
+.rb-message-workspace {
+  display: grid;
+  grid-template-columns: 220px 320px minmax(0, 1fr);
+  min-height: 580px;
+  max-width: 1500px;
+  margin: auto;
+  border: 1px solid #e5ddec;
+  border-radius: 15px;
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 12px 45px rgba(48, 20, 71, 0.07);
+}
+
+.rb-message-sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 25px 15px;
+  background: linear-gradient(160deg, #49306e, #29143f);
+  color: white;
+}
+
+.rb-workspace-brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.rb-workspace-logo {
+  background: #febd11;
+  color: #301447;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.rb-workspace-brand strong {
+  display: block;
+  font-size: 17px;
+}
+
+.rb-workspace-brand small {
+  display: block;
+  font-size: 10px;
+  color: #c8b6db;
+  margin-top: 3px;
+}
+
+.rb-sidebar-label {
+  padding: 10px;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 1.3px;
+  color: #c8b6db;
+  margin: 10px 0 5px;
+}
+
+.rb-folder {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #e2d6ef;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  text-decoration: none;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.rb-folder.active,
+.rb-folder:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.rb-folder > span {
+  font-size: 19px;
+  width: 23px;
+}
+
+.rb-sidebar-footer {
+  margin-top: auto;
+  padding: 20px 10px 0;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  font-size: 11px;
+  color: #e0d3ed;
+}
+
+.rb-sidebar-footer small {
+  display: block;
+  color: #c8b6db;
+}
+
+.rb-inbox {
+  background: #fff;
+  border-right: 1px solid #eee7f3;
+  min-width: 0;
+}
+
+.rb-inbox-heading {
+  padding: 25px 20px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rb-inbox-heading h2 {
+  font-size: 22px;
+  font-weight: 750;
+  color: #301447;
+}
+
+.rb-inbox-heading > span {
+  font-size: 12px;
+  background: #ede5f6;
+  color: #49306e;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.rb-inbox-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 15px 20px;
+  padding: 11px;
+  background: #f5f2f8;
+  border: 1px solid #e9e3ef;
+  border-radius: 8px;
+  color: #83748e;
+}
+
+.rb-inbox-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #301447;
+  width: 100%;
+  min-width: 0;
+  font-size: 12px;
+}
+
+.rb-inbox-list {
+  padding: 0 10px;
+}
+
+.rb-inbox-item {
+  display: flex;
+  width: 100%;
+  gap: 11px;
+  align-items: flex-start;
+  padding: 16px 12px;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.rb-inbox-item:hover {
+  background: #f7f3fa;
+  border-color: transparent;
+}
+
+.rb-inbox-item.selected {
+  background: #eee6f7;
+  border-color: #e0d2ef;
+}
+
+.rb-msg-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #49306e;
+  font-size: 12px;
+  font-weight: 750;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.rb-msg-avatar.large {
+  width: 46px;
+  height: 46px;
+  font-size: 15px;
+}
+
+.rb-inbox-details {
+  min-width: 0;
+  flex: 1;
+}
+
+.rb-inbox-details strong {
+  display: block;
+  color: #301447;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.rb-inbox-details p {
+  color: #807389;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rb-inbox-details small {
+  display: block;
+  font-size: 10px;
+  color: #9b8ba6;
+  margin-top: 7px;
+}
+
+.rb-empty-inbox {
+  padding: 20px;
+  color: #82758e;
+  font-size: 13px;
+}
+
+.rb-message-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #fdfcfe;
+}
+
+.rb-message-panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #fff;
+  padding: 21px 25px;
+  border-bottom: 1px solid #eee8f3;
+}
+
+.rb-message-panel-heading h2 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #301447;
+}
+
+.rb-message-panel-heading p {
+  margin-top: 4px;
+  color: #8c7d98;
+  font-size: 12px;
+}
+
+.rb-message-history {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 26px;
+  gap: 22px;
+  max-height: 460px;
+  overflow-y: auto;
+}
+
+.rb-history-date {
+  text-align: center;
+  color: #9b8da6;
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+
+.rb-message-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 80%;
+  gap: 6px;
+}
+
+.rb-message-row.own {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.rb-message-bubble {
+  padding: 13px 17px;
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.rb-message-row.received .rb-message-bubble {
+  background: #efebf4;
+  color: #40334d;
+  border-radius: 12px 12px 12px 3px;
+}
+
+.rb-message-row.own .rb-message-bubble {
+  background: #49306e;
+  color: #fff;
+  border-radius: 12px 12px 3px 12px;
+}
+
+.rb-message-row small {
+  color: #9c8da6;
+  font-size: 10px;
+}
+
+.rb-message-composer {
+  padding: 18px 22px;
+  background: white;
+  border-top: 1px solid #eee7f3;
+}
+
+.rb-message-composer form {
+  display: flex;
+  align-items: center;
+  padding: 7px;
+  gap: 10px;
+  border: 1px solid #dcd1e8;
+  border-radius: 10px;
+}
+
+.rb-message-composer input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  color: #301447;
+  font-size: 14px;
+}
+
+.rb-message-composer button {
+  padding: 11px 20px;
+  border-radius: 7px;
+  background: #49306e;
+  color: white;
+  border: none;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.rb-message-composer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.rb-message-composer button:hover:not(:disabled) {
+  background: #301447;
+}
+
+.rb-message-composer p {
+  font-size: 10px;
+  color: #8c7d98;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.rb-message-footer {
+  max-width: 1500px;
+  margin: 22px auto 0;
+  font-size: 12px;
+  text-align: center;
+  color: #8b7c98;
+}
+
+.rb-message-page button:focus-visible,
+.rb-message-page a:focus-visible,
+.rb-message-page input:focus-visible {
+  outline: 2px solid #9470ba;
+  outline-offset: 3px;
+}
+
+@media (max-width: 1100px) {
+  .rb-message-workspace {
+    grid-template-columns: 170px 270px minmax(0, 1fr);
+  }
+
+  .rb-message-page {
+    padding: 25px 2%;
+  }
+}
+
+@media (max-width: 850px) {
+  .rb-message-sidebar {
+    display: none;
+  }
+
+  .rb-message-workspace {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .rb-message-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .rb-message-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .rb-inbox-list {
+    max-height: 220px;
+    overflow-y: auto;
+  }
+
+  .rb-message-panel {
+    min-height: 450px;
+  }
+
+  .rb-message-history {
+    padding: 20px;
+  }
+}
